@@ -12,7 +12,7 @@
     "homepage": "https://cerebras.ai",
     "free_tier": "Free API key with rate limits",
     "status": "alive",
-    "last_checked": "2026-11-30T21:07:37.235Z",
+    "last_checked": "2026-12-02T05:38:19.654Z",
     "featured": false,
     "source": "github"
   },
@@ -29,7 +29,7 @@
     "homepage": "https://deepseek.com",
     "free_tier": "Free beta access with rate limits",
     "status": "alive",
-    "last_checked": "2026-11-30T21:07:37.855Z",
+    "last_checked": "2026-12-02T05:38:20.128Z",
     "featured": true,
     "source": "github"
   },
@@ -47,7 +47,7 @@
     "homepage": "https://ai.google.dev",
     "free_tier": "Free tier with generous quota, no credit card",
     "status": "degraded",
-    "last_checked": "2026-11-30T21:07:37.881Z",
+    "last_checked": "2026-12-02T05:38:20.202Z",
     "featured": true,
     "source": "github"
   },
@@ -65,7 +65,7 @@
     "homepage": "https://groq.com",
     "free_tier": "Free API key, no credit card, rate-limited",
     "status": "alive",
-    "last_checked": "2026-11-30T21:07:37.991Z",
+    "last_checked": "2026-12-02T05:38:20.348Z",
     "featured": true,
     "source": "github"
   },
@@ -82,7 +82,7 @@
     "homepage": "https://hyperbolic.xyz",
     "free_tier": "Free tier with rate limits",
     "status": "alive",
-    "last_checked": "2026-11-30T21:07:38.352Z",
+    "last_checked": "2026-12-02T05:38:20.492Z",
     "featured": false,
     "source": "github"
   },
@@ -100,7 +100,7 @@
     "homepage": "https://mistral.ai",
     "free_tier": "Free tier with rate limits, no credit card",
     "status": "alive",
-    "last_checked": "2026-11-30T21:07:38.494Z",
+    "last_checked": "2026-12-02T05:38:20.908Z",
     "featured": false,
     "source": "github"
   },
@@ -145,7 +145,7 @@
     "homepage": "https://build.nvidia.com",
     "free_tier": "Free developer credits, no credit card",
     "status": "alive",
-    "last_checked": "2026-11-30T21:07:38.583Z",
+    "last_checked": "2026-12-02T05:38:20.977Z",
     "featured": false,
     "source": "github"
   },
@@ -155,6 +155,12 @@
     "base_url": "https://openrouter.ai/api/v1",
     "protocol": "openai",
     "models": [
+      "z-ai/glm-5.4",
+      "amazon/ergo-1.0",
+      "scaledown/toolcall:free",
+      "~google/gemini-hydrogen-latest",
+      "~google/gemini-carbon-latest",
+      "~google/gemini-neon-latest",
       "~moonshotai/kimi-pro-latest",
       "stepfun/step-5",
       "inclusionai/lingsante-3.1-air-vl",
@@ -177,7 +183,6 @@
       "openai/gpt-6.2-sol:batch",
       "tencent/hy4-flash",
       "qwen/qwen4-max",
-      "inclusionai/ling-3.2-flash",
       "google/gemini-4-hydrogen",
       "google/gemini-4-hydrogen:batch",
       "baidu/ernie-5.5-flash-preview:free",
@@ -198,7 +203,6 @@
       "motif-technologies/motif-3",
       "z-ai/glm-5.3-flashx-legal",
       "particle-ai/particle-1",
-      "particle-ai/particle-1:free",
       "openai/gpt-6.1-terra-pro",
       "openai/gpt-6.1-terra-pro:batch",
       "openai/gpt-6.1-terra",
@@ -488,7 +492,6 @@
       "perplexity/sonar-pro-search",
       "mistralai/voxtral-small-24b-2507",
       "openai/gpt-oss-safeguard-20b",
-      "openai/gpt-5-image-mini",
       "anthropic/claude-haiku-4.5",
       "anthropic/claude-haiku-4.5:batch",
       "qwen/qwen3-vl-8b-instruct",
@@ -539,8 +542,6 @@
       "morph/morph-v3-fast",
       "morph/morph-v3-fast:batch",
       "mistralai/mistral-small-3.2-24b-instruct",
-      "google/gemini-2.5-flash",
-      "google/gemini-2.5-pro",
       "openai/o3-pro",
       "google/gemini-2.5-pro-preview",
       "deepseek/deepseek-r1-0528",
@@ -593,7 +594,6 @@
       "qwen/qwen-2.5-72b-instruct",
       "cohere/command-r-08-2024",
       "cohere/command-r-plus-08-2024",
-      "sao10k/l3.1-euryale-70b",
       "sao10k/l3-lunaris-8b",
       "openai/gpt-4o-2024-08-06",
       "meta-llama/llama-3.1-70b-instruct",
@@ -631,7 +631,7 @@
     "source": "overseas_aggregator",
     "featured": true,
     "status": "alive",
-    "last_checked": "2026-11-30T21:07:39.164Z"
+    "last_checked": "2026-12-02T05:38:21.288Z"
   },
   {
     "id": "openrouter-free",
@@ -639,6 +639,12 @@
     "base_url": "https://openrouter.ai/api/v1",
     "protocol": "openai",
     "models": [
+      "z-ai/glm-5.4",
+      "amazon/ergo-1.0",
+      "scaledown/toolcall:free",
+      "~google/gemini-hydrogen-latest",
+      "~google/gemini-carbon-latest",
+      "~google/gemini-neon-latest",
       "~moonshotai/kimi-pro-latest",
       "stepfun/step-5",
       "inclusionai/lingsante-3.1-air-vl",
@@ -661,7 +667,6 @@
       "openai/gpt-6.2-sol:batch",
       "tencent/hy4-flash",
       "qwen/qwen4-max",
-      "inclusionai/ling-3.2-flash",
       "google/gemini-4-hydrogen",
       "google/gemini-4-hydrogen:batch",
       "baidu/ernie-5.5-flash-preview:free",
@@ -682,7 +687,6 @@
       "motif-technologies/motif-3",
       "z-ai/glm-5.3-flashx-legal",
       "particle-ai/particle-1",
-      "particle-ai/particle-1:free",
       "openai/gpt-6.1-terra-pro",
       "openai/gpt-6.1-terra-pro:batch",
       "openai/gpt-6.1-terra",
@@ -972,7 +976,6 @@
       "perplexity/sonar-pro-search",
       "mistralai/voxtral-small-24b-2507",
       "openai/gpt-oss-safeguard-20b",
-      "openai/gpt-5-image-mini",
       "anthropic/claude-haiku-4.5",
       "anthropic/claude-haiku-4.5:batch",
       "qwen/qwen3-vl-8b-instruct",
@@ -1023,8 +1026,6 @@
       "morph/morph-v3-fast",
       "morph/morph-v3-fast:batch",
       "mistralai/mistral-small-3.2-24b-instruct",
-      "google/gemini-2.5-flash",
-      "google/gemini-2.5-pro",
       "openai/o3-pro",
       "google/gemini-2.5-pro-preview",
       "deepseek/deepseek-r1-0528",
@@ -1077,7 +1078,6 @@
       "qwen/qwen-2.5-72b-instruct",
       "cohere/command-r-08-2024",
       "cohere/command-r-plus-08-2024",
-      "sao10k/l3.1-euryale-70b",
       "sao10k/l3-lunaris-8b",
       "openai/gpt-4o-2024-08-06",
       "meta-llama/llama-3.1-70b-instruct",
@@ -1113,7 +1113,7 @@
     "homepage": "https://openrouter.ai",
     "free_tier": "Free models available, rate-limited",
     "status": "alive",
-    "last_checked": "2026-11-30T21:07:39.264Z",
+    "last_checked": "2026-12-02T05:38:21.334Z",
     "featured": false,
     "source": "github"
   },
@@ -1132,7 +1132,7 @@
     "homepage": "https://sambanova.ai",
     "free_tier": "Free API key, rate-limited",
     "status": "alive",
-    "last_checked": "2026-11-30T21:07:39.857Z",
+    "last_checked": "2026-12-02T05:38:21.647Z",
     "featured": false,
     "source": "github"
   },
@@ -1152,7 +1152,7 @@
     "source": "china_official",
     "featured": true,
     "status": "alive",
-    "last_checked": "2026-11-30T21:07:40.999Z"
+    "last_checked": "2026-12-02T05:38:22.531Z"
   },
   {
     "id": "teamorouter",
@@ -1170,7 +1170,7 @@
     "source": "china_aggregator",
     "featured": false,
     "status": "alive",
-    "last_checked": "2026-11-30T21:07:41.712Z"
+    "last_checked": "2026-12-02T05:38:23.243Z"
   },
   {
     "id": "together-ai",
@@ -1185,7 +1185,7 @@
     "homepage": "https://together.ai",
     "free_tier": "$5 free credits on signup",
     "status": "alive",
-    "last_checked": "2026-11-30T21:07:41.824Z",
+    "last_checked": "2026-12-02T05:38:23.381Z",
     "featured": false,
     "source": "github"
   },
@@ -1205,6 +1205,6 @@
     "source": "china_official",
     "featured": false,
     "status": "down",
-    "last_checked": "2026-11-30T21:07:42.175Z"
+    "last_checked": "2026-12-02T05:38:23.737Z"
   }
 ]
