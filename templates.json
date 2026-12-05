@@ -12,7 +12,7 @@
     "homepage": "https://cerebras.ai",
     "free_tier": "Free API key with rate limits",
     "status": "alive",
-    "last_checked": "2026-12-04T16:49:34.947Z",
+    "last_checked": "2026-12-05T16:59:01.093Z",
     "featured": false,
     "source": "github"
   },
@@ -29,7 +29,7 @@
     "homepage": "https://deepseek.com",
     "free_tier": "Free beta access with rate limits",
     "status": "alive",
-    "last_checked": "2026-12-04T16:49:35.418Z",
+    "last_checked": "2026-12-05T16:59:01.441Z",
     "featured": true,
     "source": "github"
   },
@@ -47,7 +47,7 @@
     "homepage": "https://ai.google.dev",
     "free_tier": "Free tier with generous quota, no credit card",
     "status": "degraded",
-    "last_checked": "2026-12-04T16:49:35.510Z",
+    "last_checked": "2026-12-05T16:59:01.476Z",
     "featured": true,
     "source": "github"
   },
@@ -65,7 +65,7 @@
     "homepage": "https://groq.com",
     "free_tier": "Free API key, no credit card, rate-limited",
     "status": "alive",
-    "last_checked": "2026-12-04T16:49:35.690Z",
+    "last_checked": "2026-12-05T16:59:01.567Z",
     "featured": true,
     "source": "github"
   },
@@ -82,7 +82,7 @@
     "homepage": "https://hyperbolic.xyz",
     "free_tier": "Free tier with rate limits",
     "status": "alive",
-    "last_checked": "2026-12-04T16:49:36.083Z",
+    "last_checked": "2026-12-05T16:59:01.920Z",
     "featured": false,
     "source": "github"
   },
@@ -100,7 +100,7 @@
     "homepage": "https://mistral.ai",
     "free_tier": "Free tier with rate limits, no credit card",
     "status": "alive",
-    "last_checked": "2026-12-04T16:49:36.295Z",
+    "last_checked": "2026-12-05T16:59:02.075Z",
     "featured": false,
     "source": "github"
   },
@@ -146,7 +146,7 @@
     "homepage": "https://build.nvidia.com",
     "free_tier": "Free developer credits, no credit card",
     "status": "alive",
-    "last_checked": "2026-12-04T16:49:36.425Z",
+    "last_checked": "2026-12-05T16:59:02.181Z",
     "featured": false,
     "source": "github"
   },
@@ -156,6 +156,7 @@
     "base_url": "https://openrouter.ai/api/v1",
     "protocol": "openai",
     "models": [
+      "stealth/tinsel-alpha",
       "qwen/qwen4-35b-a3b",
       "minimax/minimax-m4",
       "~recursive/flint-latest:free",
@@ -198,6 +199,7 @@
       "anthropic/claude-fable-5.2",
       "anthropic/claude-fable-5.2:batch",
       "meta/muse-ember",
+      "anthropic/claude-mythos-5.2",
       "liquid/lfm-3-1.7b",
       "liquid/lfm-3-1.7b:free",
       "google/gemini-omni-1.2-flash",
@@ -207,6 +209,9 @@
       "tencent/hy4",
       "motif-technologies/motif-3",
       "z-ai/glm-5.3-flashx-legal",
+      "openai/gpt-5.6-cyber",
+      "anthropic/claude-mythos-5",
+      "anthropic/claude-mythos-5.1",
       "particle-ai/particle-1",
       "particle-ai/particle-1:free",
       "openai/gpt-6.1-terra-pro",
@@ -592,7 +597,6 @@
       "mistralai/mistral-large-2407",
       "qwen/qwen-2.5-coder-32b-instruct",
       "thedrummer/unslopnemo-12b",
-      "anthracite-org/magnum-v4-72b",
       "meta-llama/llama-3.2-3b-instruct",
       "qwen/qwen-2.5-72b-instruct",
       "cohere/command-r-08-2024",
@@ -613,8 +617,6 @@
       "mistralai/mistral-large",
       "openai/gpt-3.5-turbo-0613",
       "openai/gpt-3.5-turbo-16k",
-      "mancer/weaver",
-      "undi95/remm-slerp-l2-13b",
       "gryphe/mythomax-l2-13b",
       "openai/gpt-4",
       "openrouter/auto",
@@ -633,7 +635,7 @@
     "source": "overseas_aggregator",
     "featured": true,
     "status": "alive",
-    "last_checked": "2026-12-04T16:49:36.832Z"
+    "last_checked": "2026-12-05T16:59:02.252Z"
   },
   {
     "id": "openrouter-free",
@@ -641,6 +643,7 @@
     "base_url": "https://openrouter.ai/api/v1",
     "protocol": "openai",
     "models": [
+      "stealth/tinsel-alpha",
       "qwen/qwen4-35b-a3b",
       "minimax/minimax-m4",
       "~recursive/flint-latest:free",
@@ -683,6 +686,7 @@
       "anthropic/claude-fable-5.2",
       "anthropic/claude-fable-5.2:batch",
       "meta/muse-ember",
+      "anthropic/claude-mythos-5.2",
       "liquid/lfm-3-1.7b",
       "liquid/lfm-3-1.7b:free",
       "google/gemini-omni-1.2-flash",
@@ -692,6 +696,9 @@
       "tencent/hy4",
       "motif-technologies/motif-3",
       "z-ai/glm-5.3-flashx-legal",
+      "openai/gpt-5.6-cyber",
+      "anthropic/claude-mythos-5",
+      "anthropic/claude-mythos-5.1",
       "particle-ai/particle-1",
       "particle-ai/particle-1:free",
       "openai/gpt-6.1-terra-pro",
@@ -1077,7 +1084,6 @@
       "mistralai/mistral-large-2407",
       "qwen/qwen-2.5-coder-32b-instruct",
       "thedrummer/unslopnemo-12b",
-      "anthracite-org/magnum-v4-72b",
       "meta-llama/llama-3.2-3b-instruct",
       "qwen/qwen-2.5-72b-instruct",
       "cohere/command-r-08-2024",
@@ -1098,8 +1104,6 @@
       "mistralai/mistral-large",
       "openai/gpt-3.5-turbo-0613",
       "openai/gpt-3.5-turbo-16k",
-      "mancer/weaver",
-      "undi95/remm-slerp-l2-13b",
       "gryphe/mythomax-l2-13b",
       "openai/gpt-4",
       "openrouter/auto",
@@ -1116,7 +1120,7 @@
     "homepage": "https://openrouter.ai",
     "free_tier": "Free models available, rate-limited",
     "status": "alive",
-    "last_checked": "2026-12-04T16:49:37.228Z",
+    "last_checked": "2026-12-05T16:59:02.312Z",
     "featured": false,
     "source": "github"
   },
@@ -1135,7 +1139,7 @@
     "homepage": "https://sambanova.ai",
     "free_tier": "Free API key, rate-limited",
     "status": "alive",
-    "last_checked": "2026-12-04T16:49:37.562Z",
+    "last_checked": "2026-12-05T16:59:02.602Z",
     "featured": false,
     "source": "github"
   },
@@ -1155,7 +1159,7 @@
     "source": "china_official",
     "featured": true,
     "status": "alive",
-    "last_checked": "2026-12-04T16:49:38.524Z"
+    "last_checked": "2026-12-05T16:59:03.965Z"
   },
   {
     "id": "teamorouter",
@@ -1173,7 +1177,7 @@
     "source": "china_aggregator",
     "featured": false,
     "status": "alive",
-    "last_checked": "2026-12-04T16:49:39.202Z"
+    "last_checked": "2026-12-05T16:59:04.730Z"
   },
   {
     "id": "together-ai",
@@ -1188,7 +1192,7 @@
     "homepage": "https://together.ai",
     "free_tier": "$5 free credits on signup",
     "status": "alive",
-    "last_checked": "2026-12-04T16:49:39.348Z",
+    "last_checked": "2026-12-05T16:59:04.848Z",
     "featured": false,
     "source": "github"
   },
@@ -1208,6 +1212,6 @@
     "source": "china_official",
     "featured": false,
     "status": "down",
-    "last_checked": "2026-12-04T16:49:39.680Z"
+    "last_checked": "2026-12-05T16:59:05.213Z"
   }
 ]
