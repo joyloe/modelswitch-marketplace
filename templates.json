@@ -12,7 +12,7 @@
     "homepage": "https://cerebras.ai",
     "free_tier": "Free API key with rate limits",
     "status": "alive",
-    "last_checked": "2026-12-09T23:18:25.404Z",
+    "last_checked": "2026-12-11T01:22:56.901Z",
     "featured": false,
     "source": "github"
   },
@@ -29,7 +29,7 @@
     "homepage": "https://deepseek.com",
     "free_tier": "Free beta access with rate limits",
     "status": "alive",
-    "last_checked": "2026-12-09T23:18:25.925Z",
+    "last_checked": "2026-12-11T01:22:57.238Z",
     "featured": true,
     "source": "github"
   },
@@ -47,7 +47,7 @@
     "homepage": "https://ai.google.dev",
     "free_tier": "Free tier with generous quota, no credit card",
     "status": "degraded",
-    "last_checked": "2026-12-09T23:18:25.951Z",
+    "last_checked": "2026-12-11T01:22:57.260Z",
     "featured": true,
     "source": "github"
   },
@@ -65,7 +65,7 @@
     "homepage": "https://groq.com",
     "free_tier": "Free API key, no credit card, rate-limited",
     "status": "alive",
-    "last_checked": "2026-12-09T23:18:26.044Z",
+    "last_checked": "2026-12-11T01:22:57.376Z",
     "featured": true,
     "source": "github"
   },
@@ -82,7 +82,7 @@
     "homepage": "https://hyperbolic.xyz",
     "free_tier": "Free tier with rate limits",
     "status": "alive",
-    "last_checked": "2026-12-09T23:18:26.172Z",
+    "last_checked": "2026-12-11T01:22:57.494Z",
     "featured": false,
     "source": "github"
   },
@@ -100,7 +100,7 @@
     "homepage": "https://mistral.ai",
     "free_tier": "Free tier with rate limits, no credit card",
     "status": "alive",
-    "last_checked": "2026-12-09T23:18:26.552Z",
+    "last_checked": "2026-12-11T01:22:57.624Z",
     "featured": false,
     "source": "github"
   },
@@ -148,7 +148,7 @@
     "homepage": "https://build.nvidia.com",
     "free_tier": "Free developer credits, no credit card",
     "status": "alive",
-    "last_checked": "2026-12-09T23:18:26.640Z",
+    "last_checked": "2026-12-11T01:22:57.641Z",
     "featured": false,
     "source": "github"
   },
@@ -220,7 +220,6 @@
       "anthropic/claude-mythos-5",
       "anthropic/claude-mythos-5.1",
       "particle-ai/particle-1",
-      "particle-ai/particle-1:free",
       "openai/gpt-6.1-terra-pro",
       "openai/gpt-6.1-terra-pro:batch",
       "openai/gpt-6.1-terra",
@@ -640,7 +639,7 @@
     "source": "overseas_aggregator",
     "featured": true,
     "status": "alive",
-    "last_checked": "2026-12-09T23:18:26.908Z"
+    "last_checked": "2026-12-11T01:22:57.834Z"
   },
   {
     "id": "openrouter-free",
@@ -710,7 +709,6 @@
       "anthropic/claude-mythos-5",
       "anthropic/claude-mythos-5.1",
       "particle-ai/particle-1",
-      "particle-ai/particle-1:free",
       "openai/gpt-6.1-terra-pro",
       "openai/gpt-6.1-terra-pro:batch",
       "openai/gpt-6.1-terra",
@@ -1128,7 +1126,7 @@
     "homepage": "https://openrouter.ai",
     "free_tier": "Free models available, rate-limited",
     "status": "alive",
-    "last_checked": "2026-12-09T23:18:27.894Z",
+    "last_checked": "2026-12-11T01:22:57.885Z",
     "featured": false,
     "source": "github"
   },
@@ -1147,7 +1145,7 @@
     "homepage": "https://sambanova.ai",
     "free_tier": "Free API key, rate-limited",
     "status": "alive",
-    "last_checked": "2026-12-09T23:18:28.123Z",
+    "last_checked": "2026-12-11T01:22:58.066Z",
     "featured": false,
     "source": "github"
   },
@@ -1167,7 +1165,7 @@
     "source": "china_official",
     "featured": true,
     "status": "alive",
-    "last_checked": "2026-12-09T23:18:29.303Z"
+    "last_checked": "2026-12-11T01:22:58.977Z"
   },
   {
     "id": "teamorouter",
@@ -1185,7 +1183,7 @@
     "source": "china_aggregator",
     "featured": false,
     "status": "alive",
-    "last_checked": "2026-12-09T23:18:29.976Z"
+    "last_checked": "2026-12-11T01:22:59.839Z"
   },
   {
     "id": "together-ai",
@@ -1200,7 +1198,7 @@
     "homepage": "https://together.ai",
     "free_tier": "$5 free credits on signup",
     "status": "alive",
-    "last_checked": "2026-12-09T23:18:30.106Z",
+    "last_checked": "2026-12-11T01:22:59.951Z",
     "featured": false,
     "source": "github"
   },
@@ -1219,7 +1217,7 @@
     "free_tier": "Free trial quota for new users",
     "source": "china_official",
     "featured": false,
-    "status": "down",
-    "last_checked": "2026-12-09T23:18:30.482Z"
+    "status": "alive",
+    "last_checked": "2026-12-11T01:23:00.759Z"
   }
 ]
