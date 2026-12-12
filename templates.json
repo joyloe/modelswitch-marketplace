@@ -12,7 +12,7 @@
     "homepage": "https://cerebras.ai",
     "free_tier": "Free API key with rate limits",
     "status": "alive",
-    "last_checked": "2026-12-12T01:21:40.581Z",
+    "last_checked": "2026-12-12T23:55:26.575Z",
     "featured": false,
     "source": "github"
   },
@@ -29,7 +29,7 @@
     "homepage": "https://deepseek.com",
     "free_tier": "Free beta access with rate limits",
     "status": "alive",
-    "last_checked": "2026-12-12T01:21:40.976Z",
+    "last_checked": "2026-12-12T23:55:27.085Z",
     "featured": true,
     "source": "github"
   },
@@ -47,7 +47,7 @@
     "homepage": "https://ai.google.dev",
     "free_tier": "Free tier with generous quota, no credit card",
     "status": "degraded",
-    "last_checked": "2026-12-12T01:21:41.040Z",
+    "last_checked": "2026-12-12T23:55:27.140Z",
     "featured": true,
     "source": "github"
   },
@@ -65,7 +65,7 @@
     "homepage": "https://groq.com",
     "free_tier": "Free API key, no credit card, rate-limited",
     "status": "alive",
-    "last_checked": "2026-12-12T01:21:41.165Z",
+    "last_checked": "2026-12-12T23:55:27.254Z",
     "featured": true,
     "source": "github"
   },
@@ -82,7 +82,7 @@
     "homepage": "https://hyperbolic.xyz",
     "free_tier": "Free tier with rate limits",
     "status": "alive",
-    "last_checked": "2026-12-12T01:21:41.292Z",
+    "last_checked": "2026-12-12T23:55:27.630Z",
     "featured": false,
     "source": "github"
   },
@@ -100,7 +100,7 @@
     "homepage": "https://mistral.ai",
     "free_tier": "Free tier with rate limits, no credit card",
     "status": "alive",
-    "last_checked": "2026-12-12T01:21:41.548Z",
+    "last_checked": "2026-12-12T23:55:27.786Z",
     "featured": false,
     "source": "github"
   },
@@ -148,7 +148,7 @@
     "homepage": "https://build.nvidia.com",
     "free_tier": "Free developer credits, no credit card",
     "status": "alive",
-    "last_checked": "2026-12-12T01:21:41.674Z",
+    "last_checked": "2026-12-12T23:55:27.855Z",
     "featured": false,
     "source": "github"
   },
@@ -631,7 +631,7 @@
     "source": "overseas_aggregator",
     "featured": true,
     "status": "alive",
-    "last_checked": "2026-12-12T01:21:41.976Z"
+    "last_checked": "2026-12-12T23:55:28.251Z"
   },
   {
     "id": "openrouter-free",
@@ -1110,7 +1110,7 @@
     "homepage": "https://openrouter.ai",
     "free_tier": "Free models available, rate-limited",
     "status": "alive",
-    "last_checked": "2026-12-12T01:21:42.031Z",
+    "last_checked": "2026-12-12T23:55:28.639Z",
     "featured": false,
     "source": "github"
   },
@@ -1129,7 +1129,7 @@
     "homepage": "https://sambanova.ai",
     "free_tier": "Free API key, rate-limited",
     "status": "alive",
-    "last_checked": "2026-12-12T01:21:42.131Z",
+    "last_checked": "2026-12-12T23:55:28.848Z",
     "featured": false,
     "source": "github"
   },
@@ -1149,7 +1149,7 @@
     "source": "china_official",
     "featured": true,
     "status": "alive",
-    "last_checked": "2026-12-12T01:21:42.993Z"
+    "last_checked": "2026-12-12T23:55:30.035Z"
   },
   {
     "id": "teamorouter",
@@ -1167,7 +1167,7 @@
     "source": "china_aggregator",
     "featured": false,
     "status": "alive",
-    "last_checked": "2026-12-12T01:21:43.732Z"
+    "last_checked": "2026-12-12T23:55:30.828Z"
   },
   {
     "id": "together-ai",
@@ -1182,7 +1182,7 @@
     "homepage": "https://together.ai",
     "free_tier": "$5 free credits on signup",
     "status": "alive",
-    "last_checked": "2026-12-12T01:21:43.899Z",
+    "last_checked": "2026-12-12T23:55:30.972Z",
     "featured": false,
     "source": "github"
   },
@@ -1201,7 +1201,7 @@
     "free_tier": "Free trial quota for new users",
     "source": "china_official",
     "featured": false,
-    "status": "alive",
-    "last_checked": "2026-12-12T01:21:44.777Z"
+    "status": "down",
+    "last_checked": "2026-12-12T23:55:31.291Z"
   }
 ]
