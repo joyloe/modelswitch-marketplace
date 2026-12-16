@@ -12,7 +12,7 @@
     "homepage": "https://cerebras.ai",
     "free_tier": "Free API key with rate limits",
     "status": "alive",
-    "last_checked": "2026-12-15T04:52:10.745Z",
+    "last_checked": "2026-12-16T03:37:47.392Z",
     "featured": false,
     "source": "github"
   },
@@ -29,7 +29,7 @@
     "homepage": "https://deepseek.com",
     "free_tier": "Free beta access with rate limits",
     "status": "alive",
-    "last_checked": "2026-12-15T04:52:11.188Z",
+    "last_checked": "2026-12-16T03:37:47.699Z",
     "featured": true,
     "source": "github"
   },
@@ -47,7 +47,7 @@
     "homepage": "https://ai.google.dev",
     "free_tier": "Free tier with generous quota, no credit card",
     "status": "degraded",
-    "last_checked": "2026-12-15T04:52:11.273Z",
+    "last_checked": "2026-12-16T03:37:47.745Z",
     "featured": true,
     "source": "github"
   },
@@ -65,7 +65,7 @@
     "homepage": "https://groq.com",
     "free_tier": "Free API key, no credit card, rate-limited",
     "status": "alive",
-    "last_checked": "2026-12-15T04:52:11.445Z",
+    "last_checked": "2026-12-16T03:37:47.803Z",
     "featured": true,
     "source": "github"
   },
@@ -82,7 +82,7 @@
     "homepage": "https://hyperbolic.xyz",
     "free_tier": "Free tier with rate limits",
     "status": "alive",
-    "last_checked": "2026-12-15T04:52:11.751Z",
+    "last_checked": "2026-12-16T03:37:47.911Z",
     "featured": false,
     "source": "github"
   },
@@ -100,7 +100,7 @@
     "homepage": "https://mistral.ai",
     "free_tier": "Free tier with rate limits, no credit card",
     "status": "alive",
-    "last_checked": "2026-12-15T04:52:11.978Z",
+    "last_checked": "2026-12-16T03:37:48.126Z",
     "featured": false,
     "source": "github"
   },
@@ -115,7 +115,6 @@
       "google/gemma-3-12b-it",
       "google/gemma-3-4b-it",
       "minimaxai/minimax-m3.1-flash",
-      "mistralai/mistral-large-4-1t-a52b",
       "moonshotai/kimi-k3.1-pro",
       "nvidia/ai-synthetic-video-detector",
       "nvidia/cosmos-reason2-8b",
@@ -128,7 +127,7 @@
       "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
       "nvidia/nemotron-3-ultra-550b-a55b",
       "nvidia/nemotron-3.5-bolt-e4b",
-      "nvidia/nemotron-3.5-content-safety",
+      "nvidia/nemotron-3.5-decision-8b",
       "nvidia/nemotron-3.5-embed-1b",
       "nvidia/nemotron-3.5-embed-8b",
       "nvidia/nemotron-3.5-lightning-30b-a3b",
@@ -149,7 +148,7 @@
     "homepage": "https://build.nvidia.com",
     "free_tier": "Free developer credits, no credit card",
     "status": "alive",
-    "last_checked": "2026-12-15T04:52:12.143Z",
+    "last_checked": "2026-12-16T03:37:48.167Z",
     "featured": false,
     "source": "github"
   },
@@ -159,7 +158,12 @@
     "base_url": "https://openrouter.ai/api/v1",
     "protocol": "openai",
     "models": [
+      "google/lyria-4",
+      "juice/juice-1",
+      "qwen/qwen3.8-flash-next",
+      "scaledown/toolcall-fast:free",
       "deepseek/deepseek-v4.1-flash-1214",
+      "deepseek/deepseek-v4.1-flash-1214:batch",
       "openai/gpt-6.3-astra",
       "openai/gpt-6.3-astra:batch",
       "google/gemini-nano-banana-3",
@@ -295,7 +299,6 @@
       "~openai/gpt-luna-latest",
       "sakana/fugu-ultra-v2",
       "sakana/fugu-max",
-      "inclusionai/ling-3.0-flash-vl",
       "deepseek/deepseek-v4.1-flash",
       "deepseek/deepseek-v4.1-flash:batch",
       "openai/gpt-6-astra",
@@ -635,7 +638,7 @@
     "source": "overseas_aggregator",
     "featured": true,
     "status": "alive",
-    "last_checked": "2026-12-15T04:52:12.337Z"
+    "last_checked": "2026-12-16T03:37:48.510Z"
   },
   {
     "id": "openrouter-free",
@@ -643,7 +646,12 @@
     "base_url": "https://openrouter.ai/api/v1",
     "protocol": "openai",
     "models": [
+      "google/lyria-4",
+      "juice/juice-1",
+      "qwen/qwen3.8-flash-next",
+      "scaledown/toolcall-fast:free",
       "deepseek/deepseek-v4.1-flash-1214",
+      "deepseek/deepseek-v4.1-flash-1214:batch",
       "openai/gpt-6.3-astra",
       "openai/gpt-6.3-astra:batch",
       "google/gemini-nano-banana-3",
@@ -779,7 +787,6 @@
       "~openai/gpt-luna-latest",
       "sakana/fugu-ultra-v2",
       "sakana/fugu-max",
-      "inclusionai/ling-3.0-flash-vl",
       "deepseek/deepseek-v4.1-flash",
       "deepseek/deepseek-v4.1-flash:batch",
       "openai/gpt-6-astra",
@@ -1117,7 +1124,7 @@
     "homepage": "https://openrouter.ai",
     "free_tier": "Free models available, rate-limited",
     "status": "alive",
-    "last_checked": "2026-12-15T04:52:12.450Z",
+    "last_checked": "2026-12-16T03:37:49.260Z",
     "featured": false,
     "source": "github"
   },
@@ -1136,7 +1143,7 @@
     "homepage": "https://sambanova.ai",
     "free_tier": "Free API key, rate-limited",
     "status": "alive",
-    "last_checked": "2026-12-15T04:52:12.677Z",
+    "last_checked": "2026-12-16T03:37:49.483Z",
     "featured": false,
     "source": "github"
   },
@@ -1156,7 +1163,7 @@
     "source": "china_official",
     "featured": true,
     "status": "alive",
-    "last_checked": "2026-12-15T04:52:13.834Z"
+    "last_checked": "2026-12-16T03:37:50.291Z"
   },
   {
     "id": "teamorouter",
@@ -1174,7 +1181,7 @@
     "source": "china_aggregator",
     "featured": false,
     "status": "alive",
-    "last_checked": "2026-12-15T04:52:14.488Z"
+    "last_checked": "2026-12-16T03:37:51.058Z"
   },
   {
     "id": "together-ai",
@@ -1189,7 +1196,7 @@
     "homepage": "https://together.ai",
     "free_tier": "$5 free credits on signup",
     "status": "alive",
-    "last_checked": "2026-12-15T04:52:14.630Z",
+    "last_checked": "2026-12-16T03:37:51.144Z",
     "featured": false,
     "source": "github"
   },
@@ -1209,6 +1216,6 @@
     "source": "china_official",
     "featured": false,
     "status": "alive",
-    "last_checked": "2026-12-15T04:52:15.375Z"
+    "last_checked": "2026-12-16T03:37:51.723Z"
   }
 ]
