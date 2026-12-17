@@ -12,7 +12,7 @@
     "homepage": "https://cerebras.ai",
     "free_tier": "Free API key with rate limits",
     "status": "alive",
-    "last_checked": "2026-12-16T18:48:55.744Z",
+    "last_checked": "2026-12-17T14:59:16.034Z",
     "featured": false,
     "source": "github"
   },
@@ -29,7 +29,7 @@
     "homepage": "https://deepseek.com",
     "free_tier": "Free beta access with rate limits",
     "status": "alive",
-    "last_checked": "2026-12-16T18:48:56.029Z",
+    "last_checked": "2026-12-17T14:59:16.353Z",
     "featured": true,
     "source": "github"
   },
@@ -47,7 +47,7 @@
     "homepage": "https://ai.google.dev",
     "free_tier": "Free tier with generous quota, no credit card",
     "status": "degraded",
-    "last_checked": "2026-12-16T18:48:56.081Z",
+    "last_checked": "2026-12-17T14:59:16.381Z",
     "featured": true,
     "source": "github"
   },
@@ -65,7 +65,7 @@
     "homepage": "https://groq.com",
     "free_tier": "Free API key, no credit card, rate-limited",
     "status": "alive",
-    "last_checked": "2026-12-16T18:48:56.138Z",
+    "last_checked": "2026-12-17T14:59:16.473Z",
     "featured": true,
     "source": "github"
   },
@@ -82,7 +82,7 @@
     "homepage": "https://hyperbolic.xyz",
     "free_tier": "Free tier with rate limits",
     "status": "alive",
-    "last_checked": "2026-12-16T18:48:56.258Z",
+    "last_checked": "2026-12-17T14:59:16.601Z",
     "featured": false,
     "source": "github"
   },
@@ -100,7 +100,7 @@
     "homepage": "https://mistral.ai",
     "free_tier": "Free tier with rate limits, no credit card",
     "status": "alive",
-    "last_checked": "2026-12-16T18:48:56.471Z",
+    "last_checked": "2026-12-17T14:59:16.766Z",
     "featured": false,
     "source": "github"
   },
@@ -148,7 +148,7 @@
     "homepage": "https://build.nvidia.com",
     "free_tier": "Free developer credits, no credit card",
     "status": "alive",
-    "last_checked": "2026-12-16T18:48:56.512Z",
+    "last_checked": "2026-12-17T14:59:16.789Z",
     "featured": false,
     "source": "github"
   },
@@ -160,7 +160,6 @@
     "models": [
       "google/lyria-4",
       "juice/juice-1",
-      "qwen/qwen3.8-flash-next",
       "scaledown/toolcall-fast:free",
       "deepseek/deepseek-v4.1-flash-1214",
       "deepseek/deepseek-v4.1-flash-1214:batch",
@@ -638,7 +637,7 @@
     "source": "overseas_aggregator",
     "featured": true,
     "status": "alive",
-    "last_checked": "2026-12-16T18:48:57.014Z"
+    "last_checked": "2026-12-17T14:59:17.058Z"
   },
   {
     "id": "openrouter-free",
@@ -648,7 +647,6 @@
     "models": [
       "google/lyria-4",
       "juice/juice-1",
-      "qwen/qwen3.8-flash-next",
       "scaledown/toolcall-fast:free",
       "deepseek/deepseek-v4.1-flash-1214",
       "deepseek/deepseek-v4.1-flash-1214:batch",
@@ -1124,7 +1122,7 @@
     "homepage": "https://openrouter.ai",
     "free_tier": "Free models available, rate-limited",
     "status": "alive",
-    "last_checked": "2026-12-16T18:48:57.309Z",
+    "last_checked": "2026-12-17T14:59:17.107Z",
     "featured": false,
     "source": "github"
   },
@@ -1143,7 +1141,7 @@
     "homepage": "https://sambanova.ai",
     "free_tier": "Free API key, rate-limited",
     "status": "alive",
-    "last_checked": "2026-12-16T18:48:57.440Z",
+    "last_checked": "2026-12-17T14:59:17.260Z",
     "featured": false,
     "source": "github"
   },
@@ -1163,7 +1161,7 @@
     "source": "china_official",
     "featured": true,
     "status": "alive",
-    "last_checked": "2026-12-16T18:48:58.231Z"
+    "last_checked": "2026-12-17T14:59:18.325Z"
   },
   {
     "id": "teamorouter",
@@ -1181,7 +1179,7 @@
     "source": "china_aggregator",
     "featured": false,
     "status": "alive",
-    "last_checked": "2026-12-16T18:48:58.981Z"
+    "last_checked": "2026-12-17T14:59:19.210Z"
   },
   {
     "id": "together-ai",
@@ -1196,7 +1194,7 @@
     "homepage": "https://together.ai",
     "free_tier": "$5 free credits on signup",
     "status": "alive",
-    "last_checked": "2026-12-16T18:48:59.036Z",
+    "last_checked": "2026-12-17T14:59:19.335Z",
     "featured": false,
     "source": "github"
   },
@@ -1216,6 +1214,6 @@
     "source": "china_official",
     "featured": false,
     "status": "alive",
-    "last_checked": "2026-12-16T18:48:59.611Z"
+    "last_checked": "2026-12-17T14:59:21.078Z"
   }
 ]
