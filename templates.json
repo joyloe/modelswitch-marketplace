@@ -12,7 +12,7 @@
     "homepage": "https://cerebras.ai",
     "free_tier": "Free API key with rate limits",
     "status": "alive",
-    "last_checked": "2026-12-27T15:14:09.729Z",
+    "last_checked": "2026-12-28T18:51:12.706Z",
     "featured": false,
     "source": "github"
   },
@@ -29,7 +29,7 @@
     "homepage": "https://deepseek.com",
     "free_tier": "Free beta access with rate limits",
     "status": "alive",
-    "last_checked": "2026-12-27T15:14:10.153Z",
+    "last_checked": "2026-12-28T18:51:13.046Z",
     "featured": true,
     "source": "github"
   },
@@ -47,7 +47,7 @@
     "homepage": "https://ai.google.dev",
     "free_tier": "Free tier with generous quota, no credit card",
     "status": "degraded",
-    "last_checked": "2026-12-27T15:14:10.242Z",
+    "last_checked": "2026-12-28T18:51:13.068Z",
     "featured": true,
     "source": "github"
   },
@@ -65,7 +65,7 @@
     "homepage": "https://groq.com",
     "free_tier": "Free API key, no credit card, rate-limited",
     "status": "alive",
-    "last_checked": "2026-12-27T15:14:10.386Z",
+    "last_checked": "2026-12-28T18:51:13.148Z",
     "featured": true,
     "source": "github"
   },
@@ -82,7 +82,7 @@
     "homepage": "https://hyperbolic.xyz",
     "free_tier": "Free tier with rate limits",
     "status": "alive",
-    "last_checked": "2026-12-27T15:14:10.726Z",
+    "last_checked": "2026-12-28T18:51:13.531Z",
     "featured": false,
     "source": "github"
   },
@@ -100,7 +100,7 @@
     "homepage": "https://mistral.ai",
     "free_tier": "Free tier with rate limits, no credit card",
     "status": "alive",
-    "last_checked": "2026-12-27T15:14:10.910Z",
+    "last_checked": "2026-12-28T18:51:13.676Z",
     "featured": false,
     "source": "github"
   },
@@ -148,7 +148,7 @@
     "homepage": "https://build.nvidia.com",
     "free_tier": "Free developer credits, no credit card",
     "status": "alive",
-    "last_checked": "2026-12-27T15:14:11.062Z",
+    "last_checked": "2026-12-28T18:51:13.698Z",
     "featured": false,
     "source": "github"
   },
@@ -487,9 +487,7 @@
       "openai/gpt-5.4-pro:batch",
       "openai/gpt-5.4",
       "openai/gpt-5.4:batch",
-      "google/gemini-3.1-flash-lite-preview",
       "bytedance-seed/seed-2.0-mini",
-      "google/gemini-3.1-flash-image-preview",
       "qwen/qwen3.5-35b-a3b",
       "qwen/qwen3.5-27b",
       "qwen/qwen3.5-27b:tee",
@@ -538,7 +536,6 @@
       "deepseek/deepseek-v3.2:tee",
       "anthropic/claude-opus-4.5",
       "anthropic/claude-opus-4.5:batch",
-      "google/gemini-3-pro-image-preview",
       "openai/gpt-5.1",
       "openai/gpt-5.1:batch",
       "openai/gpt-5.1-codex",
@@ -571,7 +568,6 @@
       "openai/gpt-oss-20b",
       "openai/gpt-oss-20b:batch",
       "anthropic/claude-opus-4.1",
-      "anthropic/claude-opus-4.1:batch",
       "mistralai/codestral-2508",
       "mistralai/codestral-2508:batch",
       "qwen/qwen3-coder-30b-a3b-instruct",
@@ -588,7 +584,6 @@
       "morph/morph-v3-large:batch",
       "morph/morph-v3-fast",
       "mistralai/mistral-small-3.2-24b-instruct",
-      "google/gemini-2.5-pro-preview",
       "deepseek/deepseek-r1-0528",
       "meta-llama/llama-guard-4-12b",
       "qwen/qwen3-30b-a3b",
@@ -661,7 +656,7 @@
     "source": "overseas_aggregator",
     "featured": true,
     "status": "alive",
-    "last_checked": "2026-12-27T15:14:11.631Z"
+    "last_checked": "2026-12-28T18:51:13.757Z"
   },
   {
     "id": "openrouter-free",
@@ -998,9 +993,7 @@
       "openai/gpt-5.4-pro:batch",
       "openai/gpt-5.4",
       "openai/gpt-5.4:batch",
-      "google/gemini-3.1-flash-lite-preview",
       "bytedance-seed/seed-2.0-mini",
-      "google/gemini-3.1-flash-image-preview",
       "qwen/qwen3.5-35b-a3b",
       "qwen/qwen3.5-27b",
       "qwen/qwen3.5-27b:tee",
@@ -1049,7 +1042,6 @@
       "deepseek/deepseek-v3.2:tee",
       "anthropic/claude-opus-4.5",
       "anthropic/claude-opus-4.5:batch",
-      "google/gemini-3-pro-image-preview",
       "openai/gpt-5.1",
       "openai/gpt-5.1:batch",
       "openai/gpt-5.1-codex",
@@ -1082,7 +1074,6 @@
       "openai/gpt-oss-20b",
       "openai/gpt-oss-20b:batch",
       "anthropic/claude-opus-4.1",
-      "anthropic/claude-opus-4.1:batch",
       "mistralai/codestral-2508",
       "mistralai/codestral-2508:batch",
       "qwen/qwen3-coder-30b-a3b-instruct",
@@ -1099,7 +1090,6 @@
       "morph/morph-v3-large:batch",
       "morph/morph-v3-fast",
       "mistralai/mistral-small-3.2-24b-instruct",
-      "google/gemini-2.5-pro-preview",
       "deepseek/deepseek-r1-0528",
       "meta-llama/llama-guard-4-12b",
       "qwen/qwen3-30b-a3b",
@@ -1170,7 +1160,7 @@
     "homepage": "https://openrouter.ai",
     "free_tier": "Free models available, rate-limited",
     "status": "alive",
-    "last_checked": "2026-12-27T15:14:12.409Z",
+    "last_checked": "2026-12-28T18:51:13.813Z",
     "featured": false,
     "source": "github"
   },
@@ -1189,7 +1179,7 @@
     "homepage": "https://sambanova.ai",
     "free_tier": "Free API key, rate-limited",
     "status": "alive",
-    "last_checked": "2026-12-27T15:14:12.756Z",
+    "last_checked": "2026-12-28T18:51:14.053Z",
     "featured": false,
     "source": "github"
   },
@@ -1209,7 +1199,7 @@
     "source": "china_official",
     "featured": true,
     "status": "alive",
-    "last_checked": "2026-12-27T15:14:13.704Z"
+    "last_checked": "2026-12-28T18:51:14.988Z"
   },
   {
     "id": "teamorouter",
@@ -1227,7 +1217,7 @@
     "source": "china_aggregator",
     "featured": false,
     "status": "alive",
-    "last_checked": "2026-12-27T15:14:14.353Z"
+    "last_checked": "2026-12-28T18:51:15.826Z"
   },
   {
     "id": "together-ai",
@@ -1242,7 +1232,7 @@
     "homepage": "https://together.ai",
     "free_tier": "$5 free credits on signup",
     "status": "alive",
-    "last_checked": "2026-12-27T15:14:14.487Z",
+    "last_checked": "2026-12-28T18:51:16.002Z",
     "featured": false,
     "source": "github"
   },
@@ -1262,6 +1252,6 @@
     "source": "china_official",
     "featured": false,
     "status": "down",
-    "last_checked": "2026-12-27T15:14:14.784Z"
+    "last_checked": "2026-12-28T18:51:16.328Z"
   }
 ]
